@@ -1,0 +1,7 @@
+{
+  "name": "localboxcpp-tests",
+  "private": true,
+  "devDependencies": {
+    "ws": "8.21.0"
+  }
+}

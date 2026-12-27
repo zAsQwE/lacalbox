@@ -1,0 +1,3 @@
+#pragma once
+inline constexpr const char* localboxGamesJson=R"LOCALBOXJSON(@GAMES_JSON@)LOCALBOXJSON";
+inline constexpr const char* localboxLicenses=R"LOCALBOXLICE(@THIRD_PARTY@)LOCALBOXLICE";
